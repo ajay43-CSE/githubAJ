@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Find a GK Hospital specialist by name or department and request a consultation." />
+    <title>Our Doctors | GK Hospital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="doctors">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="GK Hospital home"><span class="brand-mark">GK</span><span class="brand-text"><strong>GK Hospital</strong><small>Care Beyond Boundaries</small></span></a>
+        <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="main-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="departments.html">Departments</a></li><li><a class="active" href="doctors.html">Our Doctors</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+        <a href="appointment.html" class="btn btn-primary header-cta">Book Appointment</a>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero"><div class="container"><span class="section-tag">Expertise with empathy</span><h1>Meet the people behind your care.</h1><p>Find a specialist who understands your needs. Our doctors bring experience, collaboration, and compassion to every consultation.</p></div></section>
+      <section id="doctor-directory" class="section"><div class="container"><div class="doctor-toolbar directory-toolbar"><label class="search-box" for="doctorSearch"><span>Search doctors</span><input id="doctorSearch" type="search" placeholder="Name or specialty" /></label><label class="filter-box" for="departmentFilter"><span>Department</span><select id="departmentFilter"></select></label></div><p class="portrait-disclaimer">Profile photos are licensed illustrative stock portraits and do not depict the named practitioners.</p><div id="doctorGrid" class="doctor-grid"></div></div></section>
+      <section id="profile" class="profile section"><div class="container"><div class="section-heading"><span class="section-tag">Doctor profile</span><h2>Get to know your specialist.</h2></div><div id="doctorProfile" class="profile-card"></div></div></section>
+    </main>
+    <footer class="site-footer"><div class="container footer-grid"><div><a href="index.html" class="brand footer-brand"><span class="brand-mark">GK</span><span class="brand-text"><strong>GK Hospital</strong><small>Care Beyond Boundaries</small></span></a><p>Dedicated to clinically excellent, patient-first healthcare.</p></div><div><h4>Explore</h4><ul><li><a href="about.html">About us</a></li><li><a href="departments.html">Departments</a></li><li><a href="doctors.html">Doctors</a></li><li><a href="facilities.html">Facilities</a></li></ul></div><div><h4>Contact</h4><ul><li>+91 7449014779</li><li>care@gkhospital.example</li><li>Bengaluru, Karnataka</li></ul></div></div><div class="footer-bottom"><div class="container"><p>© 2026 GK Hospital. All rights reserved.</p></div></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
